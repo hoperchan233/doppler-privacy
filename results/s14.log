@@ -1,0 +1,12 @@
+Kenya       Emin 10 deg  allowed   448 min/d  max gap  1.6 h | per-day fix prob: dG10_1burst:36.4% dG10_1h:38.9% dG10_6h:40.2% dG10_1d:42.9% dG15_1burst:95.8% dG15_1h:96.6% dG15_6h:97.7% dG15_1d:98.8%
+Kenya       Emin 30 deg  allowed   114 min/d  max gap  2.6 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:35.2% dG15_1h:39.9% dG15_6h:42.2% dG15_1d:43.4%
+Kenya       Emin 50 deg  allowed    31 min/d  max gap  4.2 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:5.0% dG15_1h:7.6% dG15_6h:9.2% dG15_1d:9.2%
+Kenya       Emin 70 deg  allowed     6 min/d  max gap 14.2 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:0.8% dG15_1h:0.8% dG15_6h:0.8% dG15_1d:0.8%
+Fuji        Emin 10 deg  allowed   532 min/d  max gap  1.7 h | per-day fix prob: dG10_1burst:51.3% dG10_1h:53.8% dG10_6h:55.3% dG10_1d:62.4% dG15_1burst:99.5% dG15_1h:99.7% dG15_6h:99.7% dG15_1d:99.9%
+Fuji        Emin 30 deg  allowed   141 min/d  max gap  3.2 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:58.4% dG15_1h:62.4% dG15_6h:64.8% dG15_1d:70.9%
+Fuji        Emin 50 deg  allowed    40 min/d  max gap  4.0 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:9.2% dG15_1h:14.3% dG15_6h:15.1% dG15_1d:16.8%
+Fuji        Emin 70 deg  allowed     8 min/d  max gap  8.8 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:0.0% dG15_1h:0.0% dG15_6h:0.0% dG15_1d:0.0%
+North Slope Emin 10 deg  allowed   978 min/d  max gap  0.5 h | per-day fix prob: dG10_1burst:47.4% dG10_1h:50.7% dG10_6h:55.4% dG10_1d:61.9% dG15_1burst:99.7% dG15_1h:99.7% dG15_6h:100.0% dG15_1d:100.0%
+North Slope Emin 30 deg  allowed   352 min/d  max gap  3.5 h | per-day fix prob: dG10_1burst:0.8% dG10_1h:1.1% dG10_6h:1.2% dG10_1d:1.1% dG15_1burst:70.8% dG15_1h:77.0% dG15_6h:81.8% dG15_1d:88.1%
+North Slope Emin 50 deg  allowed   104 min/d  max gap  4.8 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:20.4% dG15_1h:25.5% dG15_6h:29.1% dG15_1d:33.9%
+North Slope Emin 70 deg  allowed    21 min/d  max gap  6.2 h | per-day fix prob: dG10_1burst:0.0% dG10_1h:0.0% dG10_6h:0.0% dG10_1d:0.0% dG15_1burst:1.7% dG15_1h:4.2% dG15_6h:4.2% dG15_1d:4.2%

@@ -1,0 +1,4710 @@
+{
+ "ages_d": [
+  0,
+  7,
+  14,
+  30,
+  60,
+  90,
+  180,
+  365
+ ],
+ "window_d": 7,
+ "results": {
+  "Kenya": {
+   "0": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 278.7857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.05790417627466052,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 288.7142857142857,
+     "leak_frac": 0.0004948045522018803,
+     "single_frac": 0.05294408708560119,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 277.2857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.020607934054611025,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 279.7142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.08350357507660879,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 270.07142857142856,
+     "leak_frac": 0.0,
+     "single_frac": 0.07061623909018779,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 283.2142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.029255989911727617,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 295.2857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.050072568940493466,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 272.42857142857144,
+     "leak_frac": 0.0,
+     "single_frac": 0.043523859465128475,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 284.7857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.08051166290443942,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 293.85714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.07292173067574137,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 266.57142857142856,
+     "leak_frac": 0.0,
+     "single_frac": 0.05466237942122187,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 269.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.03710575139146568,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 262.85714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.06114130434782609,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 271.35714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.05501447749407739,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 280.64285714285717,
+     "leak_frac": 0.0,
+     "single_frac": 0.05879358615423772,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 283.2142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.06633039092055486,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 261.92857142857144,
+     "leak_frac": 0.0,
+     "single_frac": 0.06190346332151623,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461367.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 264.2142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.08326574749932414,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "7": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 181.57142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.020849724626278522,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 163.07142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.039859833552343404,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 155.92857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.0018323408153916628,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 211.42857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.07094594594594594,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 208.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.05207262761219596,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 201.07142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.022735346358792183,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 226.21428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.048942216608778025,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 204.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.007329842931937173,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 192.85714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.012962962962962963,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 191.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.01080879612374208,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 136.21428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.023072889355007866,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 151.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.010843941537010843,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 150.07142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.06282722513089005,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 215.78571428571428,
+     "leak_frac": 0.0,
+     "single_frac": 0.039059913935782856,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 201.71428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.03364022662889518,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 199.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.06676238334529792,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 72.28571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.09782608695652174,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461367.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 81.07142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.027312775330396475,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "14": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 112.92857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.04680581910183428,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 108.92857142857143,
+     "leak_frac": 0.0013114754098360656,
+     "single_frac": 0.018360655737704918,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 109.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 174.85714285714286,
+     "leak_frac": 0.0032679738562091504,
+     "single_frac": 0.0392156862745098,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 146.78571428571428,
+     "leak_frac": 0.0,
+     "single_frac": 0.07980535279805352,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 164.07142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.01828471919895516,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 126.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.043993231810490696,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 117.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.03418803418803419,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 82.78571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.03968938740293356,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 103.71428571428571,
+     "leak_frac": 0.03236914600550964,
+     "single_frac": 0.028925619834710745,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 93.42857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.011467889908256881,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 82.71428571428571,
+     "leak_frac": 0.0,
+     "single_frac": 0.05785837651122625,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 88.07142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.07218167072181671,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 89.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.1005586592178771,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 82.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.03975799481417459,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 83.28571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.10034305317324185,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 49.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.007204610951008645,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "30": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 15.428571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.013888888888888888,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 9.428571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.007575757575757576,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 3.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 23.571428571428573,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 40.642857142857146,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 21.428571428571427,
+     "leak_frac": 0.043333333333333335,
+     "single_frac": 0.006666666666666667,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 1.3571428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 1.7857142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 22.857142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 43.42857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 45.92857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 45.642857142857146,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 33.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "60": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 9.214285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.007751937984496124,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 3.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 22.928571428571427,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 40.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 20.785714285714285,
+     "leak_frac": 0.041237113402061855,
+     "single_frac": 0.006872852233676976,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.9285714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 1.7857142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 22.714285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 42.357142857142854,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 45.285714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 44.285714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 32.285714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "90": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 3.357142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 22.428571428571427,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 38.857142857142854,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 19.928571428571427,
+     "leak_frac": 0.043010752688172046,
+     "single_frac": 0.007168458781362007,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.35714285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 25.642857142857142,
+     "leak_frac": 0.025069637883008356,
+     "single_frac": 0.002785515320334262,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.14285714285714285,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 22.071428571428573,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 41.857142857142854,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 43.92857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 42.357142857142854,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 31.071428571428573,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "180": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 2.142857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 19.285714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 35.714285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 14.357142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 22.714285714285715,
+     "leak_frac": 0.02830188679245283,
+     "single_frac": 0.0031446540880503146,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.14285714285714285,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 78.5,
+     "leak_frac": 0.09645131938125569,
+     "single_frac": 0.0018198362147406734,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.2857142857142857,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 109.21428571428571,
+     "leak_frac": 0.059516023544800525,
+     "single_frac": 0.0006540222367560497,
+     "acc": {
+      "dG10_W1d": 0.14285714285714285,
+      "dG10_W3d": 0.5,
+      "dG15_W1d": 0.14285714285714285,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 104.42857142857143,
+     "leak_frac": 0.054035567715458276,
+     "single_frac": 0.002051983584131327,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.12857142857142856,
+      "dG15_W3d": 0.35
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 35.142857142857146,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 25.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "365": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 47.0,
+     "leak_frac": 0.11550151975683891,
+     "single_frac": 0.001519756838905775,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.14285714285714285,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 71.35714285714286,
+     "leak_frac": 0.05405405405405406,
+     "single_frac": 0.004004004004004004,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.1
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 45.285714285714285,
+     "leak_frac": 0.033123028391167195,
+     "single_frac": 0.0015772870662460567,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.02857142857142857,
+      "dG15_W3d": 0.05
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 10.857142857142858,
+     "leak_frac": 0.05921052631578947,
+     "single_frac": 0.006578947368421052,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 12,
+     "allowed_min_per_day": 2.0714285714285716,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 12,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ]
+  },
+  "Fuji": {
+   "0": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 281.35714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.0753998476770754,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 266.42857142857144,
+     "leak_frac": 0.0,
+     "single_frac": 0.07935656836461126,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 265.35714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.040646029609690444,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 306.2142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.08887333799860042,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 274.64285714285717,
+     "leak_frac": 0.0,
+     "single_frac": 0.08140442132639791,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 277.7142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.046553497942386834,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 293.35714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.07450693937180423,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 274.2857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.05755208333333333,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 268.5,
+     "leak_frac": 0.00026602819898909286,
+     "single_frac": 0.12317105613195,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 280.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.05153061224489796,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 257.7857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.09781102798559158,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 263.92857142857144,
+     "leak_frac": 0.0,
+     "single_frac": 0.052232746955345064,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 286.7142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.1317887394120578,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 279.64285714285717,
+     "leak_frac": 0.0,
+     "single_frac": 0.07458492975734356,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 274.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.09436913451511991,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 267.2857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.07455905932656333,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 253.85714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.09425998874507598,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461367.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 246.07142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.06705370101596517,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "7": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 152.35714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.0426629160806376,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 121.71428571428571,
+     "leak_frac": 0.0,
+     "single_frac": 0.03345070422535211,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 152.42857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 174.42857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.11752661752661753,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 179.14285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.09210526315789473,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 188.57142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.06666666666666667,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 173.85714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.07682826622843057,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 138.71428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.003089598352214212,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 143.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.057682744903033316,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 160.78571428571428,
+     "leak_frac": 0.0,
+     "single_frac": 0.005775211017325633,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 114.35714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.0924422236102436,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 124.28571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.03333333333333333,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 102.07142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.052484254723582924,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 179.92857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.06589916633584755,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 174.14285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.03240360951599672,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 198.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.06724199928083423,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 102.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.03221288515406162,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461367.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 99.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.017921146953405017,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "14": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 74.78571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.01623686723973257,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 68.14285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.009433962264150943,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 81.28571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 98.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0597667638483965,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 94.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.08465608465608465,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 87.14285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.03114754098360656,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 104.14285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.0775034293552812,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 83.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.024096385542168676,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 102.07142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.03498950314905528,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 85.0,
+     "leak_frac": 0.029411764705882353,
+     "single_frac": 0.040336134453781515,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 42.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.030201342281879196,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 75.35714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.11374407582938388,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 56.214285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.11181702668360864,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 106.35714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.010073875083948958,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 91.35714285714286,
+     "leak_frac": 0.0,
+     "single_frac": 0.053166536356528536,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 109.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.05414220482713633,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 74.92857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.0019065776930409914,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "30": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 4.357142857142857,
+     "leak_frac": 0.5573770491803278,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.2857142857142857,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 9.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 28.214285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 29.428571428571427,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 31.357142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "60": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 4.357142857142857,
+     "leak_frac": 0.5573770491803278,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.2857142857142857,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 18.5,
+     "leak_frac": 0.03474903474903475,
+     "single_frac": 0.003861003861003861,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 27.928571428571427,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 28.714285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 30.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "90": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 4.357142857142857,
+     "leak_frac": 0.5573770491803278,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.2857142857142857,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 17.857142857142858,
+     "leak_frac": 0.036,
+     "single_frac": 0.004,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 46.714285714285715,
+     "leak_frac": 0.11773700305810397,
+     "single_frac": 0.0015290519877675841,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.5714285714285714,
+      "dG15_W3d": 1.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 27.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 28.214285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 29.142857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "180": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 4.071428571428571,
+     "leak_frac": 0.5964912280701754,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.2857142857142857,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 15.5,
+     "leak_frac": 0.041474654377880185,
+     "single_frac": 0.004608294930875576,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 40.857142857142854,
+     "leak_frac": 0.13111888111888112,
+     "single_frac": 0.0017482517482517483,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.5714285714285714,
+      "dG15_W3d": 1.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 46.214285714285715,
+     "leak_frac": 0.0401854714064915,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 49.785714285714285,
+     "leak_frac": 0.12482065997130559,
+     "single_frac": 0.00430416068866571,
+     "acc": {
+      "dG10_W1d": 0.2857142857142857,
+      "dG10_W3d": 0.5,
+      "dG15_W1d": 0.5714285714285714,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 55.07142857142857,
+     "leak_frac": 0.04539559014267185,
+     "single_frac": 0.0012970168612191958,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 25.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "365": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 20.785714285714285,
+     "leak_frac": 0.0859106529209622,
+     "single_frac": 0.003436426116838488,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 25.642857142857142,
+     "leak_frac": 0.008356545961002786,
+     "single_frac": 0.005571030640668524,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 32.42857142857143,
+     "leak_frac": 0.14537444933920704,
+     "single_frac": 0.0022026431718061676,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.42857142857142855,
+      "dG15_W3d": 1.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 32.714285714285715,
+     "leak_frac": 0.043668122270742356,
+     "single_frac": 0.002183406113537118,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.14285714285714285,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 12,
+     "allowed_min_per_day": 16.571428571428573,
+     "leak_frac": 0.03879310344827586,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.14285714285714285,
+      "dG15_W3d": 0.5
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 12,
+     "allowed_min_per_day": 12.642857142857142,
+     "leak_frac": 0.13559322033898305,
+     "single_frac": 0.005649717514124294,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ]
+  },
+  "North Slope": {
+   "0": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 361.57142857142856,
+     "leak_frac": 0.0,
+     "single_frac": 0.18372184907151323,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 377.35714285714283,
+     "leak_frac": 0.0001892863903085368,
+     "single_frac": 0.13742191936399772,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 376.85714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.13495072024260804,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 387.2142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.1914775871610404,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 420.2857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.23113528212100612,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 424.07142857142856,
+     "leak_frac": 0.0,
+     "single_frac": 0.07562742125652687,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 434.14285714285717,
+     "leak_frac": 0.0,
+     "single_frac": 0.17374136229022705,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 314.07142857142856,
+     "leak_frac": 0.0,
+     "single_frac": 0.2103707073004321,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 291.92857142857144,
+     "leak_frac": 0.0,
+     "single_frac": 0.2346464399314901,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 370.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.18816271447850394,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 281.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.1819335194113169,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 324.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.18121693121693122,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 275.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.3730878921441535,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 331.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.1903323262839879,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 342.35714285714283,
+     "leak_frac": 0.0,
+     "single_frac": 0.24640100146046318,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 322.64285714285717,
+     "leak_frac": 0.0,
+     "single_frac": 0.2800531326101395,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 275.2142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.18531014793667272,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461367.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 213.42857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.2520080321285141,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "7": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 62.642857142857146,
+     "leak_frac": 0.0,
+     "single_frac": 0.02280501710376283,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 59.357142857142854,
+     "leak_frac": 0.0036101083032490976,
+     "single_frac": 0.08543922984356198,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 49.142857142857146,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 226.71428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.2640201638311279,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 235.21428571428572,
+     "leak_frac": 0.0,
+     "single_frac": 0.17370179167931976,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 268.7142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.24614566719829878,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 237.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.22255639097744362,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 47.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.004511278195488722,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 58.214285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.12392638036809817,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 55.357142857142854,
+     "leak_frac": 0.0,
+     "single_frac": 0.023225806451612905,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 34.5,
+     "leak_frac": 0.0,
+     "single_frac": 0.09316770186335403,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 35.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.05102040816326531,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 54.42857142857143,
+     "leak_frac": 0.0,
+     "single_frac": 0.1325459317585302,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 132.64285714285714,
+     "leak_frac": 0.0,
+     "single_frac": 0.06515885837372105,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 150.28571428571428,
+     "leak_frac": 0.0,
+     "single_frac": 0.2262357414448669,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 92.71428571428571,
+     "leak_frac": 0.0,
+     "single_frac": 0.18798151001540833,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 30.714285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.2302325581395349,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461367.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 13.142857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.13043478260869565,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "14": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 28.785714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.034739454094292806,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 29.285714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.046341463414634146,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 16.571428571428573,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 63.714285714285715,
+     "leak_frac": 0.008968609865470852,
+     "single_frac": 0.0773542600896861,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 54.07142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.2536327608982827,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 84.71428571428571,
+     "leak_frac": 0.0,
+     "single_frac": 0.25126475548060706,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 84.21428571428571,
+     "leak_frac": 0.0,
+     "single_frac": 0.22561492790500423,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 25.571428571428573,
+     "leak_frac": 0.0,
+     "single_frac": 0.0670391061452514,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 18.214285714285715,
+     "leak_frac": 0.0,
+     "single_frac": 0.00392156862745098,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 17.357142857142858,
+     "leak_frac": 0.0,
+     "single_frac": 0.17695473251028807,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 7.428571428571429,
+     "leak_frac": 0.0,
+     "single_frac": 0.21153846153846154,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 6.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.8333333333333334,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 17.785714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.10441767068273092,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 34.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.09090909090909091,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 27.285714285714285,
+     "leak_frac": 0.0,
+     "single_frac": 0.112565445026178,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 36.57142857142857,
+     "leak_frac": 0.0,
+     "single_frac": 0.240234375,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 1.2142857142857142,
+     "leak_frac": 0.0,
+     "single_frac": 0.11764705882352941,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "30": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461337.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "60": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461307.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "90": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461217.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461247.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461277.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "180": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 0,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461037.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461067.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461097.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461127.5,
+     "unknown_sats": 3,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461157.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461187.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ],
+   "365": [
+    {
+     "D_jd": 2460857.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460887.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460917.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460947.5,
+     "unknown_sats": 6,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2460977.5,
+     "unknown_sats": 12,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    },
+    {
+     "D_jd": 2461007.5,
+     "unknown_sats": 12,
+     "allowed_min_per_day": 0.0,
+     "leak_frac": 0.0,
+     "single_frac": 0.0,
+     "acc": {
+      "dG10_W1d": 0.0,
+      "dG10_W3d": 0.0,
+      "dG15_W1d": 0.0,
+      "dG15_W3d": 0.0
+     }
+    }
+   ]
+  }
+ }
+}
