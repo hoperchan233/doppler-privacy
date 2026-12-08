@@ -1,0 +1,9 @@
+Kenya       A= 60 M=300 allowed  167 leak known-only  0.00%  with new clusters  1.16%
+Fuji        A= 60 M=300 allowed  150 leak known-only  0.02%  with new clusters  1.11%
+North Slope A= 60 M=300 allowed   76 leak known-only  0.00%  with new clusters  5.31%
+Kenya       A= 90 M=300 allowed  150 leak known-only  0.17%  with new clusters  5.38%
+Fuji        A= 90 M=300 allowed  135 leak known-only  0.16%  with new clusters  4.02%
+North Slope A= 90 M=300 allowed   46 leak known-only  0.90%  with new clusters  8.35%
+Kenya       A=180 M=300 allowed  144 leak known-only 13.87%  with new clusters 15.22%
+Fuji        A=180 M=300 allowed  129 leak known-only 14.15%  with new clusters 16.52%
+North Slope A=180 M=300 allowed   29 leak known-only 36.20%  with new clusters 54.44%

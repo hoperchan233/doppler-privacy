@@ -1,0 +1,24 @@
+Kenya       age   7 d grow   M=    60s new=0 allowed  233 min/d gap   3.6 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+Fuji        age   7 d grow   M=    60s new=0 allowed  228 min/d gap   6.5 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+North Slope age   7 d grow   M=    60s new=0 allowed  224 min/d gap   4.7 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+Kenya       age  30 d grow   M=   134s new=0 allowed  209 min/d gap   4.6 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+Fuji        age  30 d grow   M=   134s new=0 allowed  200 min/d gap   6.5 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+North Slope age  30 d grow   M=   134s new=0 allowed  162 min/d gap   8.8 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+Kenya       age  60 d grow   M=   337s new=1 allowed  155 min/d gap   6.4 h leak  1.31% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:6% dG15_W7d:47% dG15_W21d:90%
+Kenya       age  60 d cap300 M=   300s new=1 allowed  167 min/d gap   5.2 h leak  1.39% | dG10_W1d:1% dG10_W7d:3% dG10_W21d:30% dG15_W1d:6% dG15_W7d:43% dG15_W21d:100%
+Fuji        age  60 d grow   M=   337s new=1 allowed  139 min/d gap  11.1 h leak  0.82% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:3% dG15_W7d:33% dG15_W21d:90%
+Fuji        age  60 d cap300 M=   300s new=1 allowed  151 min/d gap  10.2 h leak  1.08% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:5% dG15_W7d:43% dG15_W21d:90%
+North Slope age  60 d grow   M=   337s new=1 allowed   58 min/d gap  25.0 h leak  6.10% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:11% dG15_W7d:67% dG15_W21d:100%
+North Slope age  60 d cap300 M=   300s new=1 allowed   73 min/d gap  16.1 h leak  7.08% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:20% dG15_W7d:63% dG15_W21d:100%
+Kenya       age  90 d grow   M=   633s new=1 allowed   87 min/d gap  11.0 h leak  6.35% | dG10_W1d:5% dG10_W7d:33% dG10_W21d:100% dG15_W1d:21% dG15_W7d:97% dG15_W21d:100%
+Kenya       age  90 d cap300 M=   300s new=1 allowed  158 min/d gap   6.3 h leak  6.25% | dG10_W1d:3% dG10_W7d:23% dG10_W21d:100% dG15_W1d:32% dG15_W7d:93% dG15_W21d:100%
+Fuji        age  90 d grow   M=   633s new=1 allowed   80 min/d gap  19.9 h leak  5.25% | dG10_W1d:0% dG10_W7d:3% dG10_W21d:30% dG15_W1d:28% dG15_W7d:93% dG15_W21d:100%
+Fuji        age  90 d cap300 M=   300s new=1 allowed  139 min/d gap  10.5 h leak  4.90% | dG10_W1d:1% dG10_W7d:3% dG10_W21d:0% dG15_W1d:23% dG15_W7d:93% dG15_W21d:100%
+North Slope age  90 d grow   M=   633s new=1 allowed    3 min/d gap 128.6 h leak 11.42% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+North Slope age  90 d cap300 M=   300s new=1 allowed   58 min/d gap  14.8 h leak 10.42% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:17% dG15_W7d:67% dG15_W21d:100%
+Kenya       age 180 d grow   M=  2077s new=2 allowed   15 min/d gap 314.4 h leak  0.97% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+Kenya       age 180 d cap300 M=   300s new=2 allowed  140 min/d gap   6.7 h leak 15.01% | dG10_W1d:3% dG10_W7d:33% dG10_W21d:90% dG15_W1d:49% dG15_W7d:90% dG15_W21d:100%
+Fuji        age 180 d grow   M=  2077s new=2 allowed   15 min/d gap 263.7 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+Fuji        age 180 d cap300 M=   300s new=2 allowed  126 min/d gap  18.2 h leak 16.80% | dG10_W1d:16% dG10_W7d:90% dG10_W21d:100% dG15_W1d:70% dG15_W7d:100% dG15_W21d:100%
+North Slope age 180 d grow   M=  2077s new=2 allowed    0 min/d gap 504.0 h leak  0.00% | dG10_W1d:0% dG10_W7d:0% dG10_W21d:0% dG15_W1d:0% dG15_W7d:0% dG15_W21d:0%
+North Slope age 180 d cap300 M=   300s new=2 allowed   28 min/d gap  32.2 h leak 46.93% | dG10_W1d:14% dG10_W7d:67% dG10_W21d:100% dG15_W1d:76% dG15_W7d:100% dG15_W21d:100%
