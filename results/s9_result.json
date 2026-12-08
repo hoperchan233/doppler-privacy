@@ -1,0 +1,211 @@
+{
+ "assumptions": {
+  "step_s": 10.0,
+  "days": 21,
+  "budget": 96,
+  "M_fix": 60.0,
+  "M_rand": [
+   60.0,
+   180.0
+  ],
+  "trim_hi": 120.0,
+  "attacker": "positive evidence only; hears every burst a HawkEye satellite sees; knows which one",
+  "grid": "coarse 25 km over +-1250 km, refined to 2.5 km when the feasible set is small"
+ },
+ "sites": {
+  "Kenya": {
+   "P0_fixed60": {
+    "41": {
+     "allowed_min_per_day": 282.531746031746,
+     "heard_per_day": 15.0,
+     "checks": {
+      "1d": {
+       "area_km2": 6375625.0,
+       "r_eff_km": 1424.5786984580848,
+       "centroid_err_km": 0.0,
+       "max_dist_km": 1779.180485117478,
+       "hits_edge": true
+      },
+      "7d": {
+       "area_km2": 2812.5,
+       "r_eff_km": 29.92067103010745,
+       "centroid_err_km": 41.59041207469829,
+       "max_dist_km": 116.61625232299416,
+       "hits_edge": true,
+       "refined": true
+      },
+      "21d": {
+       "area_km2": 187.5,
+       "r_eff_km": 7.725484040463792,
+       "centroid_err_km": 8.033350622388035,
+       "max_dist_km": 17.67687434914592,
+       "hits_edge": false,
+       "refined": true
+      }
+     }
+    }
+   },
+   "P1_keyed60to180": {
+    "41": {
+     "allowed_min_per_day": 189.62698412698413,
+     "heard_per_day": 12.571428571428571,
+     "checks": {
+      "1d": {
+       "area_km2": 2421875.0,
+       "r_eff_km": 878.0129586750802,
+       "centroid_err_km": 631.0705151804137,
+       "max_dist_km": 1779.180485117478,
+       "hits_edge": true
+      },
+      "7d": {
+       "area_km2": 22768.75,
+       "r_eff_km": 85.13235707442372,
+       "centroid_err_km": 35.48682473645877,
+       "max_dist_km": 150.51996997619563,
+       "hits_edge": true,
+       "refined": true
+      },
+      "21d": {
+       "area_km2": 118.75,
+       "r_eff_km": 6.148113449207418,
+       "centroid_err_km": 5.585522441260822,
+       "max_dist_km": 16.76975089528765,
+       "hits_edge": false,
+       "refined": true
+      }
+     }
+    }
+   }
+  },
+  "Fuji": {
+   "P0_fixed60": {
+    "41": {
+     "allowed_min_per_day": 285.14285714285717,
+     "heard_per_day": 15.285714285714286,
+     "checks": {
+      "1d": {
+       "area_km2": 49581.25,
+       "r_eff_km": 125.62723448500357,
+       "centroid_err_km": 144.68451595333616,
+       "max_dist_km": 356.2068926084668,
+       "hits_edge": true,
+       "refined": true
+      },
+      "7d": {
+       "area_km2": 1287.5,
+       "r_eff_km": 20.244109722623776,
+       "centroid_err_km": 13.242449077990978,
+       "max_dist_km": 54.88788962505689,
+       "hits_edge": false,
+       "refined": true
+      },
+      "21d": {
+       "area_km2": 81.25,
+       "r_eff_km": 5.085536181410274,
+       "centroid_err_km": 1.5504341823651058,
+       "max_dist_km": 10.308636674672565,
+       "hits_edge": false,
+       "refined": true
+      }
+     }
+    }
+   },
+   "P1_keyed60to180": {
+    "41": {
+     "allowed_min_per_day": 188.44444444444446,
+     "heard_per_day": 12.19047619047619,
+     "checks": {
+      "1d": {
+       "area_km2": 120000.0,
+       "r_eff_km": 195.441004761168,
+       "centroid_err_km": 116.68475782816881,
+       "max_dist_km": 442.06899738381185,
+       "hits_edge": false
+      },
+      "7d": {
+       "area_km2": 868.75,
+       "r_eff_km": 16.62924272545711,
+       "centroid_err_km": 5.896017039034897,
+       "max_dist_km": 32.59418280211763,
+       "hits_edge": false,
+       "refined": true
+      },
+      "21d": {
+       "area_km2": 412.5,
+       "r_eff_km": 11.458744610593852,
+       "centroid_err_km": 2.527681912227708,
+       "max_dist_km": 15.20416437979861,
+       "hits_edge": false,
+       "refined": true
+      }
+     }
+    }
+   }
+  },
+  "North Slope": {
+   "P0_fixed60": {
+    "41": {
+     "allowed_min_per_day": 343.26984126984127,
+     "heard_per_day": 30.333333333333332,
+     "checks": {
+      "1d": {
+       "area_km2": 65075.0,
+       "r_eff_km": 143.9236458800644,
+       "centroid_err_km": 77.8896095597561,
+       "max_dist_km": 344.92722055281837,
+       "hits_edge": false,
+       "refined": true
+      },
+      "7d": {
+       "area_km2": 25.0,
+       "r_eff_km": 2.8209479177387813,
+       "centroid_err_km": 4.00195264839553,
+       "max_dist_km": 7.074605763957657,
+       "hits_edge": false,
+       "refined": true
+      },
+      "21d": {
+       "area_km2": 6.25,
+       "r_eff_km": 1.4104739588693906,
+       "centroid_err_km": 0.0,
+       "max_dist_km": 0.0,
+       "hits_edge": false,
+       "refined": true
+      }
+     }
+    }
+   },
+   "P1_keyed60to180": {
+    "41": {
+     "allowed_min_per_day": 231.04761904761904,
+     "heard_per_day": 26.238095238095237,
+     "checks": {
+      "1d": {
+       "area_km2": 310000.0,
+       "r_eff_km": 314.1274657157109,
+       "centroid_err_km": 323.5105359798323,
+       "max_dist_km": 922.0174899713189,
+       "hits_edge": false
+      },
+      "7d": {
+       "area_km2": 4106.25,
+       "r_eff_km": 36.15328436175876,
+       "centroid_err_km": 16.298246993195637,
+       "max_dist_km": 75.50332432361844,
+       "hits_edge": true,
+       "refined": true
+      },
+      "21d": {
+       "area_km2": 106.25,
+       "r_eff_km": 5.815533114601598,
+       "centroid_err_km": 4.897301707454916,
+       "max_dist_km": 10.302004514631014,
+       "hits_edge": false,
+       "refined": true
+      }
+     }
+    }
+   }
+  }
+ }
+}

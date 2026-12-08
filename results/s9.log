@@ -1,0 +1,18 @@
+Kenya       seed 41 P0_fixed60       allowed  283 min/d heard 15.0/d |  1 d: r_eff  1424.6 km centroid err 0.0 km edge True
+Kenya       seed 41 P0_fixed60       allowed  283 min/d heard 15.0/d |  7 d: r_eff    29.9 km centroid err 41.6 km edge True
+Kenya       seed 41 P0_fixed60       allowed  283 min/d heard 15.0/d | 21 d: r_eff     7.7 km centroid err 8.0 km edge False
+Kenya       seed 41 P1_keyed60to180  allowed  190 min/d heard 12.6/d |  1 d: r_eff   878.0 km centroid err 631.1 km edge True
+Kenya       seed 41 P1_keyed60to180  allowed  190 min/d heard 12.6/d |  7 d: r_eff    85.1 km centroid err 35.5 km edge True
+Kenya       seed 41 P1_keyed60to180  allowed  190 min/d heard 12.6/d | 21 d: r_eff     6.1 km centroid err 5.6 km edge False
+Fuji        seed 41 P0_fixed60       allowed  285 min/d heard 15.3/d |  1 d: r_eff   125.6 km centroid err 144.7 km edge True
+Fuji        seed 41 P0_fixed60       allowed  285 min/d heard 15.3/d |  7 d: r_eff    20.2 km centroid err 13.2 km edge False
+Fuji        seed 41 P0_fixed60       allowed  285 min/d heard 15.3/d | 21 d: r_eff     5.1 km centroid err 1.6 km edge False
+Fuji        seed 41 P1_keyed60to180  allowed  188 min/d heard 12.2/d |  1 d: r_eff   195.4 km centroid err 116.7 km edge False
+Fuji        seed 41 P1_keyed60to180  allowed  188 min/d heard 12.2/d |  7 d: r_eff    16.6 km centroid err 5.9 km edge False
+Fuji        seed 41 P1_keyed60to180  allowed  188 min/d heard 12.2/d | 21 d: r_eff    11.5 km centroid err 2.5 km edge False
+North Slope seed 41 P0_fixed60       allowed  343 min/d heard 30.3/d |  1 d: r_eff   143.9 km centroid err 77.9 km edge False
+North Slope seed 41 P0_fixed60       allowed  343 min/d heard 30.3/d |  7 d: r_eff     2.8 km centroid err 4.0 km edge False
+North Slope seed 41 P0_fixed60       allowed  343 min/d heard 30.3/d | 21 d: r_eff     1.4 km centroid err 0.0 km edge False
+North Slope seed 41 P1_keyed60to180  allowed  231 min/d heard 26.2/d |  1 d: r_eff   314.1 km centroid err 323.5 km edge False
+North Slope seed 41 P1_keyed60to180  allowed  231 min/d heard 26.2/d |  7 d: r_eff    36.2 km centroid err 16.3 km edge True
+North Slope seed 41 P1_keyed60to180  allowed  231 min/d heard 26.2/d | 21 d: r_eff     5.8 km centroid err 4.9 km edge False

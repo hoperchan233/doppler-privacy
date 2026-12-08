@@ -1,0 +1,27 @@
+Kenya       seed 41 P0_fixed60_attacker_i_ii_only  allowed  283 min/d gap 2.6 h heard 14.7/d |  1 d: r_eff   798.1 km cell_feasible None
+Kenya       seed 41 P0_fixed60_attacker_i_ii_only  allowed  283 min/d gap 2.6 h heard 14.7/d |  7 d: r_eff    26.1 km cell_feasible None
+Kenya       seed 41 P0_fixed60_attacker_i_ii_only  allowed  283 min/d gap 2.6 h heard 14.7/d | 21 d: r_eff     2.0 km cell_feasible None
+Kenya       seed 41 P2_cell50km                    allowed  267 min/d gap 2.6 h heard 13.7/d |  1 d: r_eff   893.1 km cell_feasible None
+Kenya       seed 41 P2_cell50km                    allowed  267 min/d gap 2.6 h heard 13.7/d |  7 d: r_eff    53.4 km cell_feasible 1.0
+Kenya       seed 41 P2_cell50km                    allowed  267 min/d gap 2.6 h heard 13.7/d | 21 d: r_eff    36.2 km cell_feasible 1.0
+Kenya       seed 41 P2_cell100km                   allowed  252 min/d gap 2.6 h heard 13.7/d |  1 d: r_eff   639.6 km cell_feasible None
+Kenya       seed 41 P2_cell100km                   allowed  252 min/d gap 2.6 h heard 13.7/d |  7 d: r_eff    94.2 km cell_feasible 1.0
+Kenya       seed 41 P2_cell100km                   allowed  252 min/d gap 2.6 h heard 13.7/d | 21 d: r_eff    69.0 km cell_feasible 1.0
+Fuji        seed 41 P0_fixed60_attacker_i_ii_only  allowed  285 min/d gap 3.2 h heard 13.5/d |  1 d: r_eff   222.1 km cell_feasible None
+Fuji        seed 41 P0_fixed60_attacker_i_ii_only  allowed  285 min/d gap 3.2 h heard 13.5/d |  7 d: r_eff    25.5 km cell_feasible None
+Fuji        seed 41 P0_fixed60_attacker_i_ii_only  allowed  285 min/d gap 3.2 h heard 13.5/d | 21 d: r_eff    16.2 km cell_feasible None
+Fuji        seed 41 P2_cell50km                    allowed  270 min/d gap 3.2 h heard 13.0/d |  1 d: r_eff    61.9 km cell_feasible 1.0
+Fuji        seed 41 P2_cell50km                    allowed  270 min/d gap 3.2 h heard 13.0/d |  7 d: r_eff    41.8 km cell_feasible 1.0
+Fuji        seed 41 P2_cell50km                    allowed  270 min/d gap 3.2 h heard 13.0/d | 21 d: r_eff    38.0 km cell_feasible 1.0
+Fuji        seed 41 P2_cell100km                   allowed  257 min/d gap 3.2 h heard 12.7/d |  1 d: r_eff   140.4 km cell_feasible 1.0
+Fuji        seed 41 P2_cell100km                   allowed  257 min/d gap 3.2 h heard 12.7/d |  7 d: r_eff    92.8 km cell_feasible 1.0
+Fuji        seed 41 P2_cell100km                   allowed  257 min/d gap 3.2 h heard 12.7/d | 21 d: r_eff    76.3 km cell_feasible 1.0
+North Slope seed 41 P0_fixed60_attacker_i_ii_only  allowed  343 min/d gap 2.2 h heard 29.7/d |  1 d: r_eff   353.7 km cell_feasible None
+North Slope seed 41 P0_fixed60_attacker_i_ii_only  allowed  343 min/d gap 2.2 h heard 29.7/d |  7 d: r_eff     3.5 km cell_feasible None
+North Slope seed 41 P0_fixed60_attacker_i_ii_only  allowed  343 min/d gap 2.2 h heard 29.7/d | 21 d: r_eff     2.0 km cell_feasible None
+North Slope seed 41 P2_cell50km                    allowed  322 min/d gap 2.2 h heard 28.6/d |  1 d: r_eff   174.5 km cell_feasible None
+North Slope seed 41 P2_cell50km                    allowed  322 min/d gap 2.2 h heard 28.6/d |  7 d: r_eff    48.6 km cell_feasible 1.0
+North Slope seed 41 P2_cell50km                    allowed  322 min/d gap 2.2 h heard 28.6/d | 21 d: r_eff    39.8 km cell_feasible 1.0
+North Slope seed 41 P2_cell100km                   allowed  303 min/d gap 2.2 h heard 27.7/d |  1 d: r_eff   132.8 km cell_feasible 1.0
+North Slope seed 41 P2_cell100km                   allowed  303 min/d gap 2.2 h heard 27.7/d |  7 d: r_eff    85.5 km cell_feasible 1.0
+North Slope seed 41 P2_cell100km                   allowed  303 min/d gap 2.2 h heard 27.7/d | 21 d: r_eff    72.5 km cell_feasible 1.0
