@@ -1,0 +1,1256 @@
+{
+ "Kenya": {
+  "R7_dG10": [
+   {
+    "modeA": 299.2142857142857,
+    "pair": 0.24285714285714285,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.04285714285714286
+   },
+   {
+    "modeA": 306.07142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 285.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 284.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 279.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 294.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 306.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 279.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 291.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 302.92857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 281.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 273.07142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 277.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 285.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 297.2142857142857,
+    "pair": 0.02857142857142857,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.014285714285714285
+   },
+   {
+    "modeA": 291.7142857142857,
+    "pair": 0.38571428571428573,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.05714285714285714
+   }
+  ],
+  "R7_dG15": [
+   {
+    "modeA": 299.2142857142857,
+    "pair": 0.21428571428571427,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.07142857142857142
+   },
+   {
+    "modeA": 306.07142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 285.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 284.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 279.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 294.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 306.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 279.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 291.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 302.92857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 281.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 273.07142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 277.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 285.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 297.2142857142857,
+    "pair": 0.08571428571428572,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 291.7142857142857,
+    "pair": 0.35714285714285715,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.1
+   }
+  ],
+  "R14_dG10": [
+   {
+    "modeA": 217.85714285714286,
+    "pair": 0.7428571428571429,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.35714285714285715
+   },
+   {
+    "modeA": 275.07142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 237.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 155.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 245.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 241.28571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 274.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 215.42857142857142,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 236.21428571428572,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 259.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 238.57142857142858,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 264.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 255.07142857142858,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 252.14285714285714,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 249.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 256.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 213.78571428571428,
+    "pair": 0.42857142857142855,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.3142857142857143
+   }
+  ],
+  "R14_dG15": [
+   {
+    "modeA": 217.85714285714286,
+    "pair": 0.6571428571428571,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.4857142857142857
+   },
+   {
+    "modeA": 275.07142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 237.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 155.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 245.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 241.28571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 274.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 215.42857142857142,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 236.21428571428572,
+    "pair": 0.02857142857142857,
+    "pair_known_only": 0.02857142857142857,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 259.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 238.57142857142858,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 264.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 255.07142857142858,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 252.14285714285714,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 249.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 256.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 213.78571428571428,
+    "pair": 0.4142857142857143,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.2571428571428571
+   }
+  ]
+ },
+ "Fuji": {
+  "R7_dG10": [
+   {
+    "modeA": 301.57142857142856,
+    "pair": 0.2714285714285714,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.22857142857142856
+   },
+   {
+    "modeA": 290.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 313.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 284.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 295.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 311.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 283.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 277.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 292.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 269.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 296.85714285714283,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 287.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 284.85714285714283,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 280.92857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 291.42857142857144,
+    "pair": 0.35714285714285715,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.14285714285714285
+   }
+  ],
+  "R7_dG15": [
+   {
+    "modeA": 301.57142857142856,
+    "pair": 0.2714285714285714,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.2
+   },
+   {
+    "modeA": 290.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 313.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 284.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 295.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 311.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 283.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 277.57142857142856,
+    "pair": 0.014285714285714285,
+    "pair_known_only": 0.014285714285714285,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 292.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 269.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 296.85714285714283,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 287.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 284.85714285714283,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 280.92857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 291.42857142857144,
+    "pair": 0.4,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.08571428571428572
+   }
+  ],
+  "R14_dG10": [
+   {
+    "modeA": 213.14285714285714,
+    "pair": 0.8428571428571429,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.7714285714285715
+   },
+   {
+    "modeA": 258.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 210.92857142857142,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 159.28571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 242.85714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 222.85714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 279.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 203.64285714285714,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 206.0,
+    "pair": 0.14285714285714285,
+    "pair_known_only": 0.14285714285714285,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 251.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 226.21428571428572,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 255.28571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 274.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 256.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 222.14285714285714,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 231.78571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 193.07142857142858,
+    "pair": 0.8857142857142857,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.6571428571428571
+   }
+  ],
+  "R14_dG15": [
+   {
+    "modeA": 213.14285714285714,
+    "pair": 0.8428571428571429,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.7714285714285715
+   },
+   {
+    "modeA": 258.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 210.92857142857142,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 159.28571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 242.85714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 222.85714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 279.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 203.64285714285714,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 206.0,
+    "pair": 0.14285714285714285,
+    "pair_known_only": 0.14285714285714285,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 251.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 226.21428571428572,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 255.28571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 274.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 256.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 222.14285714285714,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 231.78571428571428,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 193.07142857142858,
+    "pair": 0.9142857142857143,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.7285714285714285
+   }
+  ]
+ },
+ "North Slope": {
+  "R7_dG10": [
+   {
+    "modeA": 428.42857142857144,
+    "pair": 0.2714285714285714,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.07142857142857142
+   },
+   {
+    "modeA": 439.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 403.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 403.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 448.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 456.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 466.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 343.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 306.7857142857143,
+    "pair": 0.02857142857142857,
+    "pair_known_only": 0.02857142857142857,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 398.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 321.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 330.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 310.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 349.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 363.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 361.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 362.42857142857144,
+    "pair": 0.34285714285714286,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.2857142857142857
+   }
+  ],
+  "R7_dG15": [
+   {
+    "modeA": 428.42857142857144,
+    "pair": 0.2857142857142857,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.04285714285714286
+   },
+   {
+    "modeA": 439.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 403.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 403.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 448.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 456.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 466.57142857142856,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 343.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 306.7857142857143,
+    "pair": 0.02857142857142857,
+    "pair_known_only": 0.02857142857142857,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 398.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 321.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 330.7857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 310.2142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 349.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 363.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 361.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 362.42857142857144,
+    "pair": 0.32857142857142857,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.2714285714285714
+   }
+  ],
+  "R14_dG10": [
+   {
+    "modeA": 266.85714285714283,
+    "pair": 0.8285714285714286,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.6714285714285714
+   },
+   {
+    "modeA": 332.85714285714283,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 262.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 53.357142857142854,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 359.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 317.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 371.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 172.85714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 150.21428571428572,
+    "pair": 0.15714285714285714,
+    "pair_known_only": 0.15714285714285714,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 269.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 215.35714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 312.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 275.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 247.71428571428572,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 242.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 179.14285714285714,
+    "pair": 0.7142857142857143,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.7142857142857143
+   }
+  ],
+  "R14_dG15": [
+   {
+    "modeA": 266.85714285714283,
+    "pair": 0.8571428571428571,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.7571428571428571
+   },
+   {
+    "modeA": 332.85714285714283,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 262.64285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 53.357142857142854,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 359.2857142857143,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 317.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 371.14285714285717,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 172.85714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 150.21428571428572,
+    "pair": 0.15714285714285714,
+    "pair_known_only": 0.15714285714285714,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 269.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 215.35714285714286,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 312.0,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 276.42857142857144,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 275.7142857142857,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 247.71428571428572,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 242.5,
+    "pair": 0.0,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.0
+   },
+   {
+    "modeA": 179.14285714285714,
+    "pair": 0.7142857142857143,
+    "pair_known_only": 0.0,
+    "single_unknown": 0.6714285714285714
+   }
+  ]
+ }
+}
