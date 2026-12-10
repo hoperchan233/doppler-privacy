@@ -1,0 +1,20 @@
+\begin{table*}[!t]
+\centering
+\caption{Attack stages across the three sites (range over sites, \% of days, $D=5$~km). Exposure: two known eavesdroppers in view during a burst; capture: one burst received by two eavesdroppers with SNR $\ge 10$~dB; located by a single satellite or by a pair: a trusted estimate within $D$.}
+\label{tab:stages}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{96 bursts/day, $\delta G=10$~dB} & \multicolumn{4}{c}{480 bursts/day, $\delta G=15$~dB} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Scheme & exposure & capture & single & pair & exposure & capture & single & pair \\
+\midrule
+No protection & 100 & 100 & 97.6--99.5 & 100 & 100 & 100 & 100 & 100 \\
+Random offset & 100 & 100 & 18.0--42.4 & 100 & 100 & 100 & 87.9--99.7 & 100 \\
+Elevation mask $30^\circ$ & 100 & 100 & 99.7--100 & 100 & 100 & 100 & 100 & 100 \\
+Scheduling only & 0.0--0.3 & 0.0--0.3 & 35.3--77.5 & 0.0--0.2 & 0.0--1.5 & 0.0--1.5 & 90.1--99.3 & 0.0--0.8 \\
+Pre-compensation only & 100 & 100 & 8.2--12.9 & 100 & 100 & 100 & 23.2--24.7 & 100 \\
+Proposed & 0.0--0.8 & 0.0--0.8 & 1.5--2.9 & 0.0--0.3 & 0.0--1.7 & 0.0--1.7 & 3.2--3.9 & 0.0--0.8 \\
+\bottomrule
+\end{tabular}
+\end{table*}

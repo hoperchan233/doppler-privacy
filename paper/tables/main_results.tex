@@ -1,0 +1,26 @@
+\begin{table}[!t]
+\centering
+\caption{Transmission time and localization success per site (load 96 bursts/day, $\delta G=10$~dB, $D=5$~km, one day of observation, 595 deployment-days per entry). A dagger marks a scheme that cannot carry the load on some days.}
+\label{tab:main}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{Kenya} & \multicolumn{2}{c}{Fuji} & \multicolumn{2}{c}{North Slope} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Scheme & min/day & located & min/day & located & min/day & located \\
+\midrule
+No protection & 448 & 100\% & 532 & 100\% & 978 & 100\% \\
+Power control & 448 & 100\% & 532 & 100\% & 978 & 100\% \\
+Random offset & 448 & 100\% & 532 & 100\% & 978 & 100\% \\
+Mask $30^\circ$ & 114 & 100\% & 141 & 100\% & 352 & 100\% \\
+Mask $50^\circ$ & 31$^\dagger$ & 100\% & 40$^\dagger$ & 100\% & 104 & 100\% \\
+Sched.\ only & 288 & 35.5\% & 287 & 51.3\% & 376 & 77.5\% \\
+Pre-comp.\ only & 448 & 100\% & 532 & 100\% & 978 & 100\% \\
+Proposed & 288 & 1.8\% & 287 & 1.5\% & 376 & 3.2\% \\
+\midrule
+Chance level$^\ddagger$ & & 3.0\% & & 3.0\% & & 3.5\% \\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}\footnotesize $^\ddagger$Fraction of days on which the spoofed position itself lies within $D$ of the true position ($a=50$~km).
+\end{table}
