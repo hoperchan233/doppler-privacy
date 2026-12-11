@@ -5,7 +5,7 @@ S = json.load(open("../../results/s18_result.json"))
 SITES = [("Kenya", "Kenya"), ("Fuji", "Fuji"), ("North Slope", "North Slope")]
 ROWS = [("none", "No protection"), ("power_ctrl", "Power control"), ("rand_offset", "Random offset"),
         ("gate30", "Mask $30^\\circ$"), ("gate50", "Mask $50^\\circ$"),
-        ("sched_only", "Sched.\\ only"), ("precomp_only", "Pre-comp.\\ only"), ("ours", "Proposed")]
+        ("sched_only", "Sched.\\ only"), ("precomp_only", "Pre-comp.\\ only"), ("ours_launch", "Proposed")]
 
 
 def pct(v):
@@ -26,7 +26,7 @@ def main_table(dG=10, L=96):
             dag = "$^\\dagger$" if x["load_met"] < 0.999 else ""
             cells += [f"{x['tx_min_per_day']:.0f}{dag}", f"{pct(x['located_5km'])}\\%"]
         out.append(f"{name} & " + " & ".join(cells) + " \\\\")
-    ch = [S[s][f"ours_dG{dG}_L{L}"]["chance_5km"] for s, _ in SITES]
+    ch = [S[s][f"ours_launch_dG{dG}_L{L}"]["chance_5km"] for s, _ in SITES]
     out += ["\\midrule", "Chance level$^\\ddagger$ & & " + " & & ".join(f"{c*100:.1f}\\%" for c in ch) + " \\\\",
             "\\bottomrule", "\\end{tabular}", "",
             "\\vspace{2pt}\\footnotesize $^\\ddagger$Fraction of days on which the spoofed position itself lies within $D$ of the true position ($a=50$~km).",
@@ -36,7 +36,7 @@ def main_table(dG=10, L=96):
 
 def stage_table():
     rows = [("none", "No protection"), ("rand_offset", "Random offset"), ("gate30", "Elevation mask $30^\\circ$"),
-            ("sched_only", "Scheduling only"), ("precomp_only", "Pre-compensation only"), ("ours", "Proposed")]
+            ("sched_only", "Scheduling only"), ("precomp_only", "Pre-compensation only"), ("ours", "Proposed, weekly updates only"), ("ours_launch", "Proposed")]
     def rng_(key, field, dG, L):
         v = [S[s][f"{key}_dG{dG}_L{L}"][field] * 100 for s, _ in SITES]
         lo, hi = min(v), max(v)
@@ -60,3 +60,27 @@ def stage_table():
 open("main_results.tex", "w").write(main_table())
 open("stages.tex", "w").write(stage_table())
 print(open("main_results.tex").read()); print(open("stages.tex").read())
+
+
+def cell_table():
+    """Cell-size sweep (weekly updates, no extra update after launches; row 'ours' in every run)."""
+    runs = [(25, json.load(open("../../results/s18_cell25_result.json"))), (50, S),
+            (100, json.load(open("../../results/s18_cell100_result.json")))]
+    out = ["\\begin{table}[!t]", "\\centering",
+           "\\caption{Effect of the cell side $a$ (96 bursts/day, $\\delta G=10$~dB, weekly updates). Located and chance level in \\% of days, given as located/chance.}",
+           "\\label{tab:cell}", "\\setlength{\\tabcolsep}{3pt}", "\\begin{tabular}{lccccc}", "\\toprule",
+           "$a$ & Site & min/day & $D=1$~km & $D=5$~km & $D=20$~km \\\\", "\\midrule"]
+    for a, R in runs:
+        for i, (s, lab) in enumerate(SITES):
+            x = R[s]["ours_dG10_L96"]
+            c = [f"{x[f'located_{d}km']*100:.1f}/{x[f'chance_{d}km']*100:.1f}" for d in (1, 5, 20)]
+            first = f"{a}~km" if i == 0 else ""
+            out.append(f"{first} & {lab} & {x['tx_min_per_day']:.0f} & " + " & ".join(c) + " \\\\")
+        if a != 100:
+            out.append("\\midrule")
+    out += ["\\bottomrule", "\\end{tabular}", "\\end{table}"]
+    return "\n".join(out)
+
+
+open("cell.tex", "w").write(cell_table())
+print(open("cell.tex").read())

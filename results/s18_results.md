@@ -1,3 +1,5 @@
+> **2026-12-11:** superseded. Scheduling is now evaluated for the whole 50 km cell and the main table uses the full update rule (weekly + after each launch). Current numbers: results/s18_result.json and the paper tables (paper/tables/*.tex); sweeps in s18_cell25/100 and s18_upd3/14/30.
+
 # s18 评估结果（2026-12-09）
 
 定义：观测 1 天（动物当天不动），分母 = 17 个窗口 × 7 天 × 5 次抽样 = 每地点每行 595 个部署日。

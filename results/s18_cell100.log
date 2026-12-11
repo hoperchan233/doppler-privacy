@@ -1,0 +1,32 @@
+window 2 done
+window 0 done
+window 6 done
+window 4 done
+window 1 done
+window 3 done
+window 5 done
+window 7 done
+window 8 done
+window 10 done
+window 14 done
+window 12 done
+window 9 done
+window 11 done
+window 15 done
+window 13 done
+window 16 done
+== Kenya
+  ours_dG10_L96               263 min/d load met 100% | exposure   0% capture   0% | 5 km: loc  0.3% (Dop  0.3, pair  0.0) misled 36.1% chance  1.0% | 20 km: loc  6.1% (Dop  5.7, pair  0.3) misled 36.8% chance 12.4%
+  ours_dG10_L480              263 min/d load met  87% | exposure   1% capture   1% | 5 km: loc  2.4% (Dop  1.7, pair  0.7) misled 85.2% chance  1.3% | 20 km: loc 12.4% (Dop 11.8, pair  0.8) misled 79.5% chance 11.8%
+  ours_dG15_L96               263 min/d load met 100% | exposure   0% capture   0% | 5 km: loc  0.2% (Dop  0.2, pair  0.0) misled 38.0% chance  0.7% | 20 km: loc  4.4% (Dop  4.0, pair  0.3) misled 38.8% chance 10.4%
+  ours_dG15_L480              263 min/d load met  87% | exposure   1% capture   1% | 5 km: loc  1.7% (Dop  0.8, pair  0.8) misled 87.1% chance  0.7% | 20 km: loc 15.0% (Dop 14.3, pair  0.8) misled 77.3% chance 13.3%
+== Fuji
+  ours_dG10_L96               263 min/d load met 100% | exposure   0% capture   0% | 5 km: loc  0.5% (Dop  0.5, pair  0.0) misled 51.1% chance  0.8% | 20 km: loc  5.5% (Dop  5.5, pair  0.0) misled 50.1% chance 10.8%
+  ours_dG10_L480              263 min/d load met  73% | exposure   0% capture   0% | 5 km: loc  1.7% (Dop  1.7, pair  0.0) misled 94.8% chance  1.2% | 20 km: loc 12.9% (Dop 12.9, pair  0.0) misled 84.4% chance 10.8%
+  ours_dG15_L96               263 min/d load met 100% | exposure   0% capture   0% | 5 km: loc  0.5% (Dop  0.5, pair  0.0) misled 51.6% chance  0.7% | 20 km: loc  7.4% (Dop  7.4, pair  0.0) misled 49.6% chance 12.3%
+  ours_dG15_L480              263 min/d load met  73% | exposure   0% capture   0% | 5 km: loc  1.0% (Dop  1.0, pair  0.0) misled 95.5% chance  0.8% | 20 km: loc 12.4% (Dop 12.4, pair  0.0) misled 84.4% chance 11.4%
+== North Slope
+  ours_dG10_L96               349 min/d load met 100% | exposure   1% capture   1% | 5 km: loc  0.7% (Dop  0.3, pair  0.3) misled 77.8% chance  0.7% | 20 km: loc  8.9% (Dop  8.4, pair  0.5) misled 70.1% chance 11.9%
+  ours_dG10_L480              349 min/d load met  92% | exposure   2% capture   2% | 5 km: loc  1.8% (Dop  1.0, pair  0.8) misled 96.8% chance  0.8% | 20 km: loc 12.8% (Dop 11.8, pair  1.2) misled 86.7% chance 10.8%
+  ours_dG15_L96               349 min/d load met 100% | exposure   1% capture   1% | 5 km: loc  0.7% (Dop  0.3, pair  0.3) misled 77.6% chance  0.5% | 20 km: loc  8.9% (Dop  8.6, pair  0.3) misled 69.9% chance  9.2%
+  ours_dG15_L480              349 min/d load met  92% | exposure   2% capture   2% | 5 km: loc  2.0% (Dop  1.2, pair  0.8) misled 96.3% chance  1.3% | 20 km: loc 11.8% (Dop 10.9, pair  1.3) misled 87.2% chance  9.1%

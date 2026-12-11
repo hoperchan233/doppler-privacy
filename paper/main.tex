@@ -2,11 +2,15 @@
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{makecell}
 \usepackage{url}
 \usepackage{xcolor}
 \usepackage{algorithm}
 \usepackage{algpseudocode}
+\algtext*{EndIf}
 \usepackage{cite}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,patterns}
 
 \newtheorem{lemma}{Lemma}
 \newtheorem{proposition}{Proposition}
@@ -26,7 +30,7 @@
 \maketitle
 
 \begin{abstract}
-Satellite Internet-of-Things (IoT) terminals, such as wildlife tags, transmit short uplink bursts that any low Earth orbit (LEO) satellite in view can receive. Payload encryption protects the content, but the signal still reveals the terminal position: a single passive receiver can estimate it from the Doppler history, and a pair of receivers can locate it from the time and frequency differences of arrival (TDOA/FDOA). We study this threat for eavesdroppers whose orbits are public, using a commercial radio-frequency (RF) geolocation constellation as a benchmark. We show that random frequency offsets average out over repeated bursts, that any transmit offset cancels in TDOA/FDOA, and that power control or an elevation mask leaves single-satellite Doppler localization intact for narrowband waveforms. We therefore combine ephemeris-based transmission scheduling, which lets at most one known eavesdropper receive each burst, with keyed Doppler pre-compensation toward a spoofed position in a public grid cell. Using 18 months of published orbital elements, we measure how fast stored elements age and derive the update rule: one authenticated update per week and after each launch. Replays on the real constellation history at three sites show that, at equal traffic load, the scheme reduces the fraction of days on which the terminal is located within 5~km from 100\% for all baselines to 1.5\%--3.2\%, the chance level of a 50~km cell, while keeping 287--376~min/day of transmission time.
+Satellite Internet-of-Things (IoT) terminals, such as wildlife tags, transmit short uplink bursts that any low Earth orbit (LEO) satellite in view can receive. Payload encryption protects the content, but the signal still reveals the terminal position: a single passive receiver can estimate it from the Doppler history, and a pair of receivers can locate it from the time and frequency differences of arrival (TDOA/FDOA). We study this threat for eavesdroppers whose orbits are public, using a commercial radio-frequency (RF) geolocation constellation as a benchmark. We show that random frequency offsets average out over repeated bursts, that any transmit offset cancels in TDOA/FDOA, and that power control or an elevation mask leaves single-satellite Doppler localization intact for narrowband waveforms. We therefore combine ephemeris-based transmission scheduling, which lets at most one known eavesdropper receive each burst, with keyed Doppler pre-compensation toward a spoofed position in a public grid cell. Using 18 months of published orbital elements, we measure how fast stored elements age and derive the update rule: one authenticated update per week and after each launch. Replays on the real constellation history at three sites show that, at equal traffic load, the scheme reduces the fraction of days on which the terminal is located within 5~km from 100\% for all baselines to 0.7\%--1.8\%, below the chance level of a 50~km cell, while keeping 276--364~min/day of transmission time.
 \end{abstract}
 
 \begin{IEEEkeywords}
@@ -49,7 +53,7 @@ Our contributions are as follows.
 \item \emph{Limits of simple countermeasures.} We show that random offsets lose their effect as $1/\sqrt{N}$ with the number of bursts, that transmit offsets do not change TDOA/FDOA, and that an elevation mask cannot bring a zenith eavesdropper below the legitimate link SNR. On the real constellation, masks of $30^\circ$ and $50^\circ$ leave the terminal located within 5~km on 100\% of days.
 \item \emph{Scheme.} We combine ephemeris-based transmission scheduling, under which at most one known eavesdropper receives each burst, with keyed Doppler and timing pre-compensation toward a spoofed position. Both depend on the true position only through a public grid cell (spatial cloaking~\cite{gruteser2003cloaking}), which gives cell-level indistinguishability for a single receiver. The waveform is unchanged, and the legitimate receiver recovers the position to 0.02--0.18~km.
 \item \emph{Measured ephemeris ageing.} From 58,757 published element sets of 46 satellites over 18 months, the 95th percentile of the pass-time error of stored elements is 24~s after 7 days and 117~s after 14 days. This yields the update rule: one authenticated update per week and one after each launch, a few kilobytes delivered by an unmanned aerial vehicle (UAV), a ground gateway or a satellite downlink.
-\item \emph{Evaluation on the real constellation history.} We replay deployments at three sites with paired per-site comparisons at equal traffic load and link requirement. The terminal is located within 5~km on 1.5\%--3.2\% of days, the chance level of a 50~km cell, compared with 100\% for all baselines; the ablation shows that neither mechanism suffices alone.
+\item \emph{Evaluation on the real constellation history.} We replay deployments at three sites with paired per-site comparisons at equal traffic load and link requirement. The terminal is located within 5~km on 0.7\%--1.8\% of days, below the chance level of a 50~km cell (2.2\%--3.5\%), compared with 100\% for all baselines; the ablation shows that neither mechanism suffices alone.
 \end{enumerate}
 
 Section~\ref{sec:related} reviews related work. Section~\ref{sec:model} gives the system and threat model, and Section~\ref{sec:leak} the leakage of unprotected uplinks. Section~\ref{sec:scheme} presents the scheme and Section~\ref{sec:analysis} its analysis. Section~\ref{sec:eval} evaluates it, Section~\ref{sec:discussion} discusses its limits, and Section~\ref{sec:conclusion} concludes.
@@ -69,13 +73,66 @@ HoloTrace~\cite{holotrace} and fake path injection~\cite{li2023fakepath} modify 
 \subsection{Low Probability of Detection in LEO Links}
 Covert communication bounds what a warden can detect~\cite{bash2013lpd}, and recent work restricts LEO uplinks to times when the satellite is overhead to avoid a UAV warden~\cite{leo_covert_uav}. These works address detection. We address localization, and we show in Section~\ref{sec:analysis} that restricting transmission to high elevations does not prevent it for narrowband waveforms.
 
-\todo{Table~I: comparison of related work (signal-level defense, single receiver, receiver pairs, multi-day accumulation, legitimate recovery, real orbits).}
+Table~\ref{tab:related} summarizes the differences.
+
+\begin{table}[!t]
+\centering
+\caption{Comparison with related work. \checkmark: addressed; $\circ$: discussed without design or evaluation; --: not addressed.}
+\label{tab:related}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lcccccc}
+\toprule
+Work & Goal & \makecell{Signal\\level} & \makecell{Moving\\observers} & \makecell{Receiver\\pairs} & \makecell{Legit.\\recovery} & \makecell{Real\\orbits} \\
+\midrule
+SoK~\cite{koisser2024sok} & Loc. & $\circ$ & $\circ$ & $\circ$ & -- & -- \\
+HoloTrace~\cite{holotrace} & Loc. & \checkmark & -- & -- & -- & -- \\
+Fake paths~\cite{li2023fakepath} & Loc. & \checkmark & -- & -- & \checkmark & -- \\
+Doppler spoof.~\cite{argyriou2022doppler} & Vel. & \checkmark & -- & -- & $\circ$ & -- \\
+LEO covert~\cite{leo_covert_uav} & Det. & \checkmark & -- & -- & -- & -- \\
+This work & Loc. & \checkmark & \checkmark & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize Loc.: location; Vel.: velocity; Det.: detection. In~\cite{argyriou2022doppler} the legitimate receiver compensates the spoofed shift to demodulate.
+\end{table}
 
 %======================================================================
 \section{System Model and Threat Model}\label{sec:model}
 %======================================================================
 \subsection{Network Model}
-A terminal with a GNSS receiver sends $L$ bursts per day at carrier $f_0$ (401.65~MHz in the evaluation) to a legitimate LEO constellation. The link to the satellites is uplink-only. The terminal stores the orbital elements of the satellites it must account for and receives an authenticated element update once per week and after each launch, over a short-range link from a UAV or a ground gateway, or over a satellite downlink where available. The update carries a few kilobytes, and the terminal only receives. If no update arrives for 14 days, the terminal stops transmitting until the next one. The operator holds the terminal keys, which are derived as in ARROW~\cite{arrow}.
+A terminal with a GNSS receiver sends $L$ bursts per day at carrier $f_0$ (401.65~MHz in the evaluation) to a legitimate LEO constellation. The link to the satellites is uplink-only. The terminal stores the orbital elements of the satellites it must account for and receives an authenticated element update once per week and after each launch, over a short-range link from a UAV or a ground gateway, or over a satellite downlink where available. The update carries a few kilobytes, and the terminal only receives. If no update arrives for 14 days, the terminal stops transmitting until the next one. The operator holds the terminal keys, which are derived as in ARROW~\cite{arrow}. Fig.~\ref{fig:scenario} illustrates the setting.
+
+\begin{figure}[!t]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize,
+  sat/.style={draw,fill=gray!15,minimum width=0.42cm,minimum height=0.26cm,inner sep=0pt},
+  up/.style={-{Stealth[length=1.6mm]},thick},
+  ev/.style={-{Stealth[length=1.6mm]},dashed}]
+% ground and grid cells
+\fill[gray!8] (-0.1,-0.75) rectangle (8.2,0);
+\draw (-0.1,0) -- (8.2,0);
+\foreach \u in {0.6,2.6,4.6,6.6} \draw[gray] (\u,0) -- (\u,-0.15);
+\draw[gray,<->] (2.6,-0.58) -- node[fill=gray!8,inner sep=1pt]{cell $c$, side $a$} (4.6,-0.58);
+% terminal and spoofed point
+\fill (3.1,0) circle (2.2pt) node[below=1pt]{$\bx$};
+\draw[thick,fill=white] (4.15,0) circle (2.2pt) node[below=1pt]{$\bd_c$};
+% legitimate satellite
+\node[sat,label=above:{legitimate}] (L) at (0.9,2.6) {};
+\draw[up] (3.1,0.08) -- (L.south east);
+% known eavesdropper in view
+\node[sat,fill=red!15,label=above:{eavesdropper $e$}] (E) at (5.0,2.6) {};
+\draw[up] (3.1,0.08) -- (E.south west);
+\draw[ev,red!70!black] (E.south) -- node[right=1pt,pos=0.45,align=left,font=\scriptsize]{sees Doppler\\and TOA of $\bd_c$} (4.15,0.08);
+% second eavesdropper, not in view
+\node[sat,fill=red!15,label={[align=center]above:{eavesdropper $e'$\\(out of view)}}] (E2) at (7.4,1.5) {};
+% update link
+\node[draw,rounded corners=1pt,fill=gray!15,inner sep=2pt,font=\scriptsize] (U) at (0.75,0.75) {UAV or gateway};
+\draw[-{Stealth[length=1.4mm]},densely dotted] (U.east) -- node[above,sloped,font=\scriptsize]{update} (2.98,0.1);
+\end{tikzpicture}
+\caption{Setting. The terminal at $\bx$ transmits only when at most one known eavesdropper can receive the burst, and pre-compensates its Doppler and timing so that this eavesdropper observes a terminal at the keyed point $\bd_c$ of the public cell $c$. The legitimate receiver removes the offset with the key. Element updates arrive weekly and after each launch.}
+\label{fig:scenario}
+\end{figure}
 
 \subsection{Signal Model}
 Let $\bx$ be the terminal position and $\bs_j(t)$, $\bv_j(t)$ the Earth-fixed position and velocity of satellite $j$. With $\dot r_j(t;\mathbf{y}) = \bv_j(t)^{\mathsf T}(\bs_j(t)-\mathbf{y})/\|\bs_j(t)-\mathbf{y}\|$ and $g_j(t;\mathbf{y}) = 1-\dot r_j(t;\mathbf{y})/c$, satellite $j$ measures the frequency and time of arrival (TOA) of a burst sent at time $t_t$ with frequency $f_t$ as
@@ -98,7 +155,7 @@ We report three stages per day: \emph{pair exposure}, when a burst is sent while
 \section{Location Leakage of Unprotected Uplinks}\label{sec:leak}
 %======================================================================
 \subsection{Single Receiver}
-A single receiver estimates $(\bx,\beta)$ from~\eqref{eq:freq} by nonlinear least squares. With one burst per minute over one day, a synthetic eavesdropper at 550~km locates an unprotected terminal to 0.12--0.15~km. If the terminal transmits at GNSS-scheduled instants, the receiver can also use~\eqref{eq:toa} with known $t_t$ and locates it to 0.8~km; a keyed jitter of 1~ms raises this error to 20~km. \todo{CRB of the unprotected case and comparison with the estimator.}
+A single receiver estimates $(\bx,\beta)$ from~\eqref{eq:freq} by nonlinear least squares. With one burst per minute over one day, a synthetic eavesdropper at 550~km and $53^\circ$ inclination receives 34 and 51 bursts above $5^\circ$ at Kenya and Fuji and locates an unprotected terminal with a median error of 0.15 and 0.12~km. The Cram\'er--Rao bound (CRB) for $(\bx,\beta)$ gives a root-mean-square error of 0.19 and 0.15~km for the same geometry; since the median of a two-dimensional Gaussian error is about $0.83$ times its root mean square, the estimator is close to efficient. At the North Slope the same orbit gives only 7 low-elevation bursts, and the error is 1.8~km (CRB 2.7~km). If the terminal transmits at GNSS-scheduled instants, the receiver can also use~\eqref{eq:toa} with known $t_t$ and locates it to 0.8~km; a keyed jitter of 1~ms raises this error to 20~km.
 
 \subsection{Receiver Pairs}
 For one burst received by satellites $j$ and $k$, the TDOA $\tau_j-\tau_k$ and FDOA $f_j-f_k$ give two equations that, with the Earth surface, determine $\bx$~\cite{ho1997tdoafdoa}.
@@ -114,13 +171,50 @@ A public grid divides the ground into cells of side $a$ ($a=50$~km by default). 
 
 \begin{figure}[!t]
 \centering
-\fbox{\parbox{0.9\columnwidth}{\centering\vspace{1.5cm}\todo{Fig.~2: transmitter block diagram (grid cell, scheduler, pre-compensation, keys, update receiver)}\vspace{1.5cm}}}
-\caption{Transmitter of the proposed scheme.}
+\begin{tikzpicture}[font=\footnotesize,
+  blk/.style={draw,rounded corners=1pt,align=center,minimum height=8mm,minimum width=2.2cm,inner sep=2pt,fill=gray!8},
+  ar/.style={-{Stealth[length=1.5mm]}},lab/.style={font=\scriptsize}]
+\node[blk] (gnss) at (0,0) {GNSS receiver\\$\bx$, $t$};
+\node[blk] (cell) at (2.9,0) {Cell $c(\bx)$\\with hysteresis};
+\node[blk] (prf) at (5.8,0) {Spoofed point\\$\bd_c=\mathrm{PRF}_K(c)$};
+\node[blk] (eph) at (0,-1.45) {Stored elements\\age $\alpha$};
+\node[blk] (sch) at (2.9,-1.45) {Scheduler\\(i)--(iii), $U(\alpha)$, $\epsilon(\alpha)$};
+\node[blk] (pre) at (5.8,-1.45) {Pre-compensation\\\eqref{eq:precomp}, \eqref{eq:pretime}, jitter $\eta_K$};
+\node[blk] (upd) at (0,-2.9) {Update receiver\\(receive only)};
+\node[blk,fill=white] (rad) at (5.8,-2.9) {Unchanged\\narrowband radio};
+\draw[ar] (gnss) -- (cell);
+\draw[ar] (cell) -- (prf);
+\draw[ar] (cell) -- node[right,lab]{$c$} (sch);
+\draw[ar] (prf) -- node[right,lab]{$\bd_c$} (pre);
+\draw[ar] (upd) -- node[right,lab]{authenticated} (eph);
+\draw[ar] (eph) -- (sch);
+\draw[ar] (sch) -- node[above,lab]{$e$} (pre);
+\draw[ar] (pre) -- node[right,lab]{$f_t$, $t_t$} (rad);
+\end{tikzpicture}
+\caption{Transmitter of the proposed scheme. The schedule and the spoofed point depend on the position only through the cell.}
 \label{fig:block}
 \end{figure}
 
 \subsection{Ephemeris-Based Transmission Scheduling}
-The terminal may transmit at time $t$ only if (i) a legitimate satellite sees the whole cell; (ii) at most one known eavesdropper can see any point of the cell during $[t-M,t+M]$; and (iii) that eavesdropper sees either all of the cell or none of it. Conditions (ii) and (iii) are evaluated with the uncertainty of the stored elements: an eavesdropper counts as possibly in view if any point of its orbit within $\pm U(\alpha)$ of the predicted along-track position, widened by the cross-track error $\epsilon(\alpha)$, sees the cell. Here $\alpha$ is the age of the stored elements, and $U(\alpha)$, $\epsilon(\alpha)$ are the 99th percentiles measured in Section~\ref{sec:eval}. Because the decision depends on $\bx$ only through $c(\bx)$, which bursts are received by which satellite reveals the cell but not the position inside it. Cell changes use hysteresis, so that an animal moving along a cell boundary does not reveal it. \todo{Algorithm~1.}
+The terminal may transmit at time $t$ only if (i) a legitimate satellite sees the whole cell; (ii) at most one known eavesdropper can see any point of the cell during $[t-M,t+M]$; and (iii) that eavesdropper sees either all of the cell or none of it. Conditions (ii) and (iii) are evaluated with the uncertainty of the stored elements: an eavesdropper counts as possibly in view if any point of its orbit within $\pm U(\alpha)$ of the predicted along-track position, widened by the cross-track error $\epsilon(\alpha)$, sees the cell. Here $\alpha$ is the age of the stored elements, and $U(\alpha)$, $\epsilon(\alpha)$ are the 99th percentiles measured in Section~\ref{sec:eval}. Because the decision depends on $\bx$ only through $c(\bx)$, which bursts are received by which satellite reveals the cell but not the position inside it. Cell changes use hysteresis, so that an animal moving along a cell boundary does not reveal it. Algorithm~\ref{alg:tx} summarizes the decision for one slot. The replay in Section~\ref{sec:eval} enforces conditions (i) and (ii); condition (iii) is evaluated separately in Section~\ref{sec:robust}.
+
+\begin{algorithm}[!t]
+\caption{Transmission decision for one slot}\label{alg:tx}
+\begin{algorithmic}[1]
+\Require GNSS position $\bx$ and time $t$; stored elements of legitimate and known eavesdropping satellites, of age $\alpha$; keys $K$
+\If{$\alpha > 14$~days} \Return no transmission \EndIf
+\State $c \gets$ cell of $\bx$, kept until $\bx$ is a margin $h$ inside a neighbouring cell \Comment{hysteresis}
+\State $\bd_c \gets \mathrm{PRF}_K(c)$
+\If{no legitimate satellite sees all corners of $c$ above $10^\circ$} \Return no transmission \EndIf
+\State $P \gets \{e:$ $e$, shifted by up to $\pm U(\alpha)$ along track and $\epsilon(\alpha)+a/\sqrt2$ across track, sees a point of $c$ during $[t-M,t+M]\}$
+\If{$|P|\ge 2$} \Return no transmission \EndIf
+\If{$P=\{e\}$ and $e$ may see only part of $c$} \Return no transmission \EndIf
+\State $\eta \gets$ keyed jitter of the slot
+\State $e \gets$ the satellite in $P$, or, if $P=\emptyset$, the known eavesdropper highest above $c$
+\State compute $f_t$, $t_t$ from~\eqref{eq:precomp}, \eqref{eq:pretime} for $e$
+\State set power for SNR $\Gamma_L$ at the legitimate satellite; transmit
+\end{algorithmic}
+\end{algorithm}
 
 \subsection{Keyed Pre-Compensation Toward a Spoofed Position}
 For the known eavesdropper $e$ that can be in view, the terminal sets
@@ -143,8 +237,9 @@ The legitimate receiver obtains $\bd_c$ from the cell index in the encrypted pay
 If the offsets added to $f_t$ or $t_t$ are independent and identically distributed with zero mean and variance $\sigma_p^2$, independent of the geometry, the least-squares estimate of $\bx$ from $N$ bursts remains consistent, and its error covariance scales as $(\sigma_w^2+\sigma_p^2)/N$.
 \end{lemma}
 \begin{proof}
-The offsets enter~\eqref{eq:freq} and~\eqref{eq:toa} as additive noise of variance $\sigma_p^2$ that is independent of $\bx$. \todo{Short derivation with the Fisher information.}
+Write the measurements of $N$ bursts as $y_n = h_n(\boldsymbol\theta) + w_n + p_n$, where $\boldsymbol\theta=(\bx,\beta)$, $h_n$ is the noise-free right-hand side of~\eqref{eq:freq} or~\eqref{eq:toa}, $w_n$ is the measurement noise of variance $\sigma_w^2$, and $p_n$ is the offset, or its effect $p_n g_j$ on the received frequency, which differs from $p_n$ by less than $3\times10^{-5}$ in relative terms. The sum $w_n+p_n$ is zero-mean, white and independent of $\boldsymbol\theta$, with variance $\sigma_w^2+\sigma_p^2$. The least-squares estimate is therefore consistent, and its asymptotic covariance is $(\sigma_w^2+\sigma_p^2)\,(\mathbf H^{\mathsf T}\mathbf H)^{-1}$, with $\mathbf H$ the $N\times3$ Jacobian of $(h_1,\dots,h_N)$. Each burst adds a positive semidefinite term $\nabla h_n\nabla h_n^{\mathsf T}$ to $\mathbf H^{\mathsf T}\mathbf H$, which grows linearly in $N$ for a fixed distribution of the geometry. Hence the covariance scales as $(\sigma_w^2+\sigma_p^2)/N$. For Gaussian offsets this is also the CRB.
 \end{proof}
+For uniform offsets in $\pm B$, $\sigma_p^2 = B^2/3$. In the setting of Section~\ref{sec:leak}, an offset of $B=1$~kHz raises the CRB at Kenya and Fuji from 0.15--0.19~km to 38--50~km for one day, and the estimator reaches 33--44~km (median). For a static terminal observed over $k$ days, both fall by about $\sqrt{k}$.
 
 \begin{lemma}[Cancellation in receiver pairs]\label{lem:pair}
 For a burst received by satellites $j$ and $k$, the TDOA does not depend on $t_t$, and a frequency offset $\Delta f = f_t-f_0$ changes the FDOA by the relative amount $\Delta f/f_0$, which is below $2.5\times10^{-6}$ for $|\Delta f|\le 1$~kHz.
@@ -156,10 +251,18 @@ From~\eqref{eq:toa}, $\tau_j-\tau_k = (\|\bs_j-\bx\|-\|\bs_k-\bx\|)/c + w_{\tau,
 Lemma~\ref{lem:pair} implies that no transmitter-side processing protects against a receiver pair; the only remedy is to prevent two receivers from capturing the same burst, which is what scheduling enforces.
 
 \begin{proposition}[Cell-level indistinguishability]\label{prop:cell}
-Assume that the transmission schedule and $\bd_c$ depend on $\bx$ only through $c(\bx)$ and the key, that each burst is received by at most one known eavesdropper $e$, and that the stored elements of $e$ are exact. Then, for every $\bx$ in cell $c$, the observations of $e$ have the same distribution as those of an unprotected terminal at $\bd_c$ with the same schedule. Hence the posterior of $\bx$ given these observations equals the prior restricted to cell $c$, for any number of bursts.
+Assume that the transmission schedule and $\bd_c$ depend on $\bx$ only through $c(\bx)$ and the key; that the stored elements are exact, so that conditions (ii) and (iii) hold and each burst is received by at most one known eavesdropper $e$, which sees all of $c$ or none of it; and that $e$ detects every burst sent while it is in view, so that received power carries no information. Then, for every $\bx$ in cell $c$, the observations of $e$ have the same distribution as those of an unprotected terminal at $\bd_c$ with the same schedule. Hence the posterior of $\bx$ given these observations equals the prior restricted to cell $c$, for any number of bursts.
 \end{proposition}
 \begin{proof}
-\todo{Write out: substitute~\eqref{eq:precomp}--\eqref{eq:pretime}; the schedule is a function of $c$; the noise distribution does not depend on $\bx$.}
+Fix the key $K$ and a cell $c$. By assumption, the set of slots in which the terminal transmits, and hence the times $t_0$, depends on $\bx$ only through $c$; so do $\bd_c$ and the jitter $\eta$. Condition (iii) makes the visibility of $e$ from $\bx$ a function of $c$ as well, so the set of bursts that $e$ observes does not depend on where $\bx$ lies in $c$. Substituting~\eqref{eq:pretime} into~\eqref{eq:toa} for $j=e$ gives
+\begin{equation*}
+\tau_e = t_0+\eta+\|\bs_e(t)-\bd_c\|/c+w_\tau,
+\end{equation*}
+which is the TOA of an unprotected terminal at $\bd_c$ that transmits at $t_0+\eta$. Substituting~\eqref{eq:precomp} into~\eqref{eq:freq} gives
+\begin{equation*}
+f_e = f_0\,g_e(t;\bd_c) + \beta\,g_e(t;\bx) + w_f,
+\end{equation*}
+whereas an unprotected terminal at $\bd_c$ produces $f_0\,g_e(t;\bd_c) + \beta\,g_e(t;\bd_c) + w_f$. The two differ by $\beta\,(\dot r_e(t;\bd_c)-\dot r_e(t;\bx))/c$. For $|\beta|\le 1$~kHz and two points less than $a\sqrt2$ apart in a 50~km cell, this is below $10^{-2}$~Hz, more than two orders of magnitude below the standard deviation of $w_f$; it vanishes exactly if the pre-compensation scales the oscillator output, so that the radiated frequency is $(f_0+\beta)\,g_e(t;\bd_c)/g_e(t;\bx)$. With this term neglected, the observations of $e$ are a function of $(c,K)$ and of noise whose distribution does not depend on $\bx$. The likelihood of the observations is therefore constant over $\bx\in c$ for every $K$, and so is its average over the unknown key. By Bayes' rule, the posterior of $\bx$ is the prior restricted to $c$. The argument holds burst by burst, so it does not depend on the number of bursts.
 \end{proof}
 
 \begin{remark}[Elevation mask with power control]
@@ -172,7 +275,7 @@ Proposition~\ref{prop:cell} does not cover satellites unknown to the terminal, w
 \section{Performance Evaluation}\label{sec:eval}
 %======================================================================
 \subsection{Setup}
-\emph{Orbits.} The legitimate constellation consists of the 25 Kin\'eis satellites (published elements, epoch 21 November 2026). The known eavesdroppers are the 46 HawkEye~360 satellites, with their 58,757 general perturbations element sets published between 1 June 2025 and 7 December 2026~\cite{spacetrack}. All orbits are propagated with SGP4~\cite{vallado2006sgp4}. The true orbit on each day is the element set published closest to that day; satellites launched during the period are included. The terminal holds, after each update, the latest set of every satellite that is at most 30 days old, with weekly updates at a random phase.
+\emph{Orbits.} The legitimate constellation consists of the 25 Kin\'eis satellites (published elements, epoch 21 November 2026). The known eavesdroppers are the 46 HawkEye~360 satellites, with their 58,757 general perturbations element sets published between 1 June 2025 and 7 December 2026~\cite{spacetrack}. All orbits are propagated with SGP4~\cite{vallado2006sgp4}. The true orbit on each day is the element set published closest to that day; satellites launched during the period are included. The terminal holds, after each update, the latest set of every satellite that is at most 30 days old. Updates arrive weekly at a random phase and one day after the first elements of a newly launched satellite are published.
 
 \emph{Deployments.} The sites are Kenya ($0^\circ$, $37^\circ$E), Fuji ($35.2^\circ$N, $138.8^\circ$E) and the North Slope of Alaska ($70.2^\circ$N, $148.3^\circ$W). We replay 17 windows of 7 days, one per month from 1 July 2025, with five random draws per day, which gives 595 deployment-days per site and scheme.
 
@@ -185,14 +288,14 @@ Proposition~\ref{prop:cell} does not cover satellites unknown to the terminal, w
 \subsection{Localization Success per Site}
 \input{tables/main_results}
 
-Table~\ref{tab:main} pairs transmission time and localization success per site. All baselines are located on 100\% of days. The $50^\circ$ mask cannot carry 96 bursts per day at Kenya and Fuji. The proposed scheme is located on 1.5\%--3.2\% of days, which matches the chance level of 3.0\%--3.5\% at which the spoofed position itself falls within 5~km of the true one. With $D=1$~km, it is located on at most 0.7\% of days. On the days on which a satellite collects enough bursts for a confident fix, the attacker trusts the spoofed position: 38\%--74\% of days at 96 bursts per day.
+Table~\ref{tab:main} pairs transmission time and localization success per site. All baselines are located on 100\% of days. The $50^\circ$ mask cannot carry 96 bursts per day at Kenya and Fuji. The proposed scheme is located on 0.7\%--1.8\% of days, below the chance level of 2.2\%--3.5\% at which the spoofed position itself falls within 5~km of the true one. With $D=1$~km, it is located on at most 0.2\% of days. On the days on which a satellite collects enough bursts for a confident fix, the attacker trusts the spoofed position: 32\%--76\% of days at 96 bursts per day.
 
-Compared with the $30^\circ$ mask, the scheme provides 2.5 times the transmission time at Kenya, 2.0 times at Fuji and 1.07 times at the North Slope, and reduces localization from 100\% to the chance level at all three sites. Compared with no protection, it gives up 36\%--62\% of the transmission time. More transmission opportunities are thus not traded for more exposure.
+Compared with the $30^\circ$ mask, the scheme provides 2.4 times the transmission time at Kenya, 2.0 times at Fuji and 1.03 times at the North Slope, and reduces localization from 100\% to below the chance level at all three sites. Compared with no protection, it gives up 38\%--63\% of the transmission time. More transmission opportunities are thus not traded for more exposure.
 
 \subsection{Ablation}
 \input{tables/stages}
 
-Table~\ref{tab:stages} separates the stages. Scheduling alone removes pair exposure (at most 1.7\% of days) but leaves the terminal located by a single satellite on 35\%--78\% of days at 96 bursts per day and 90\%--99\% at 480. Pre-compensation alone reduces single-satellite localization but leaves pair localization at 100\%. Random offsets are averaged out as the load grows (Lemma~\ref{lem:random}). Only the combination reaches the chance level.
+Table~\ref{tab:stages} separates the stages. Scheduling alone reduces pair exposure to at most 1.5\% of days but leaves the terminal located by a single satellite on 35\%--78\% of days at 96 bursts per day and 89\%--99\% at 480. Pre-compensation alone reduces single-satellite localization to 9\%--27\%, because it is exact only for the satellite it targets, and leaves pair localization at 100\%. Without the update after each launch, pair exposure at 480 bursts per day rises from at most 0.8\% to at most 1.5\% of days. Random offsets are averaged out as the load grows (Lemma~\ref{lem:random}). Only the combination reaches the chance level.
 
 \subsection{Measured Ephemeris Ageing and the Update Rule}
 \begin{table}[!t]
@@ -212,10 +315,30 @@ Age & median & 95th pct. & 99th pct. & cross-track 99th pct. \\
 \end{tabular}
 \end{table}
 
-For each satellite, we take a stored set every 7 days and compare it with the set published closest to each later date. Table~\ref{tab:ageing} shows that the along-track phase of the stored elements is lost within 60--90 days, whereas the orbital planes remain predictable for half a year. Fitting the past drift and extrapolating it does not reduce the error. Weekly updates keep the 99th percentile margin below about 2~min. \todo{Fig.: ageing quantiles versus age; rerun the update-interval replay (s13, s15) with the corrected update contents.}
+For each satellite, we take a stored set every 7 days and compare it with the set published closest to each later date. Table~\ref{tab:ageing} shows that the along-track phase of the stored elements is lost within 60--90 days, whereas the orbital planes remain predictable for half a year. Fitting the past drift and extrapolating it does not reduce the error. Fig.~\ref{fig:ageing} shows the full curves: the 95th percentile of the pass-time error grows about fivefold each time the age doubles, while the cross-track error grows slowly. Weekly updates keep the 99th percentile margin below about 2~min.
 
-\subsection{Robustness}
-With 480 bursts per day and $\delta G=15$~dB, the scheme is located within 5~km on 3.9\%--4.2\% of days against a chance level of 2.5\%--3.4\%, and pair exposure stays at or below 1.7\%. With $D=20$~km, it is located on 15\%--40\% of days, close to the chance level of a 50~km cell (32\%--38\%): the protection is at the cell level, and the cell size sets the privacy granularity. \todo{Cell size 25 and 100~km; schedule side information; cost (longest gap).}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/ageing.pdf}
+\caption{Error of stored HawkEye~360 elements versus age, for satellites launched more than 90 days earlier. (a) Pass-time error, median and 95th percentile. (b) Cross-track error, 99th percentile.}
+\label{fig:ageing}
+\end{figure}
+
+Fig.~\ref{fig:update} repeats the replay with updates every 3, 7, 14 and 30 days, without the extra update after launches. Shorter intervals allow smaller margins and thus more transmission time: 301--446~min/day with 3-day updates against 275--363~min/day with weekly updates, at the same localization level. With 14-day updates, the transmission time falls to 219--253~min/day, pair exposure rises to 9\%--11\% of days, and the terminal is located on 9\%--12\% of days, largely by receiver pairs. With 30-day updates, the terminal pauses after 14 days without an update, transmits 138--158~min/day and cannot carry the load on 15\%--33\% of days. One week is therefore the longest interval that keeps localization below the chance level.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{figures/update.pdf}
+\caption{Effect of the update interval (96 bursts/day, $\delta G=10$~dB, 50~km cells, no extra update after launches). (a) Transmission time. (b) Fraction of days located within 5~km; the chance level is about 3\%.}
+\label{fig:update}
+\end{figure}
+
+\subsection{Robustness}\label{sec:robust}
+With 480 bursts per day and $\delta G=15$~dB, the scheme is located within 5~km on 2.9\%--3.7\% of days against a chance level of 2.2\%--3.2\%, and pair exposure stays at or below 0.8\%; the schedule carries the full load on 87\%--95\% of days. With $D=20$~km, it is located on 17\%--26\% of days at 96 bursts per day and 34\%--41\% at 480, against a chance level of 32\%--40\%: the protection is at the cell level, and the cell size sets the privacy granularity. \input{tables/cell}
+
+\emph{Cell size.} Table~\ref{tab:cell} repeats the replay with cells of 25 and 100~km (weekly updates). Halving the cell side adds about 2\% of transmission time and raises the chance level within 5~km from 3\%--5\% to 11\%--13\%; doubling it costs 4\%--5\% of transmission time and lowers the chance level to about 1\%. For every cell size, localization stays at or below the chance level within sampling error (one day is 0.17\%). The cell side thus sets the privacy granularity at a small cost in transmission time, and it can be chosen per deployment.
+
+\emph{Schedule side information.} Even without the content of the bursts, the attacker learns at which times which satellite received a burst, and each such event constrains $\bx$: the receiving satellite is in view, a legitimate satellite is in view, and no other known eavesdropper is in view within $\pm M$. We intersect these constraints over a grid of candidate positions for a worst-case attacker that hears every burst in view of a known eavesdropper, with fresh elements and $M=60$~s. If the terminal schedules for its exact position, the feasible region shrinks to an effective radius of 2--16~km after 21 days at the three sites. With conditions (i)--(iii) on a 50~km cell, the feasible region still contains the whole cell after 21 days, at a cost of 5\%--6\% of transmission time; the longest gap between transmission opportunities stays at 2.2--3.2~h.
 
 %======================================================================
 \section{Discussion}\label{sec:discussion}
@@ -225,7 +348,7 @@ The scheme hides the position, not the presence of the terminal. It trusts the o
 %======================================================================
 \section{Conclusion}\label{sec:conclusion}
 %======================================================================
-Encryption does not hide where a satellite IoT terminal is. Random offsets average out, transmit offsets cancel in receiver pairs, and power control or an elevation mask leaves single-satellite Doppler localization intact. Scheduling against known receivers combined with keyed pre-compensation toward a position in a public cell reduces localization to the chance level of the cell without changing the waveform, provided the stored elements are updated weekly and after each launch.
+Encryption does not hide where a satellite IoT terminal is. Random offsets average out, transmit offsets cancel in receiver pairs, and power control or an elevation mask leaves single-satellite Doppler localization intact. Scheduling against known receivers combined with keyed pre-compensation toward a position in a public cell reduces localization to or below the chance level of the cell without changing the waveform, provided the stored elements are updated weekly and after each launch.
 
 \bibliographystyle{IEEEtran}
 \bibliography{refs}

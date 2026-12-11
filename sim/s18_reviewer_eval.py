@@ -23,6 +23,8 @@ Localization success (one day of observation, animal static within the day; deno
    'Confident but wrong': the attacker trusts an estimate that is more than D_th away (it was misled).
    Noise: Doppler 2.2 Hz per burst (calibrated, includes transmitter jitter), TOA 10 us, FDOA 1 Hz per satellite.
 
+Scheduling is evaluated for the whole grid cell (a legit satellite sees all four corners; an eavesdropper counts
+if it can see any point of the cell, i.e. the cross-track margin is widened by half the cell diagonal).
 Rows: none (fixed power), power control, random offset U[-250, 250] Hz (+ power control), elevation gate 30/50 deg
 (+ power control), scheduling only, pre-compensation only, ours (scheduling + pre-compensation), ours with an extra
 update after each launch.  Scheduling and pre-compensation use the elements the tag holds (weekly update, random phase),
@@ -42,12 +44,15 @@ STEP, WDAYS, DRAWS = 30.0, 7, 5
 LOADS = (96, 480)
 GAMMA_L, TH_NB = 10 ** 1.2, 10 ** 1.0
 SIG_F, SIG_T, SIG_FD = 2.2, 10e-6, 1.0
-CELL_KM, B_RAND = 50.0, 250.0
+import os
+CELL_KM, B_RAND = float(os.environ.get("CELL_KM", 50.0)), 250.0
 DTHS = (1.0, 5.0, 20.0)
 DGS = (10, 15)
-UPD = 7
+UPD = float(os.environ.get("UPD", 7))
 SITES = [("Kenya", 0.0, 37.0), ("Fuji", 35.2, 138.8), ("North Slope", 70.2, -148.3)]
-ROWS = ("none", "power_ctrl", "rand_offset", "gate30", "gate50", "sched_only", "precomp_only", "ours", "ours_launch")
+ROWS = tuple(os.environ["ROWS"].split(",")) if os.environ.get("ROWS") else (
+    "none", "power_ctrl", "rand_offset", "gate30", "gate50", "sched_only", "precomp_only", "ours", "ours_launch")
+TAG = os.environ.get("TAG", "")
 WE = 7.2921150e-5
 NWIN = int(sys.argv[1]) if len(sys.argv) > 1 else 17
 
@@ -230,15 +235,31 @@ def run_window(j):
         labs = np.stack([pass_ids(ev[i]) for i in range(nS)])
         covis = ev.sum(0) >= 2
         RL10 = np.where(elk >= 10, rngk, np.inf).min(0)
+        # Grid cell of side CELL_KM; the terminal lies uniformly in its cell, a new cell each day (animal moves).
+        ux = rng.uniform(0, 1, (WDAYS, 2))
+        HALF_DIAG = CELL_KM / math.sqrt(2)
+        cell_leg = np.zeros(T, bool)          # some Kineis satellite >= 10 deg over the whole cell
+        for dd in range(WDAYS):
+            md = day == dd
+            ok_all = np.ones((rek.shape[0], md.sum()), bool)
+            for cx in (0.0, 1.0):
+                for cy in (0.0, 1.0):
+                    xc = to_x(la, lo, (cx - ux[dd, 0]) * CELL_KM, (cy - ux[dd, 1]) * CELL_KM)
+                    ok_all &= elevation_deg(rek[:, md], xc) >= 10
+            cell_leg[md] = ok_all.any(0)
         sched = {}
         for wl in (False, True):
             SR, SV, segs = stored[wl]
             okA = np.zeros(T, bool)
             for m, rp, vp, U, X in segs:
                 cnt = np.zeros(m.sum(), int)
-                for i in range(len(U)):
-                    cnt += possible(rp[i], vp[i], x, U[i], X[i])
-                okA[m] = cnt < 2
+                dseg = day[m]
+                for dd in np.unique(dseg):
+                    xc = to_x(la, lo, (0.5 - ux[dd, 0]) * CELL_KM, (0.5 - ux[dd, 1]) * CELL_KM)
+                    sel = dseg == dd
+                    for i in range(len(U)):
+                        cnt[sel] += possible(rp[i][sel], vp[i][sel], xc, U[i], X[i] + HALF_DIAG)
+                okA[m] = (cnt < 2) & cell_leg[m]
             with np.errstate(invalid="ignore"):
                 el_st = elevation_deg(np.nan_to_num(SR, nan=0.0), x)
             el_st[np.isnan(SR[..., 0])] = -999
@@ -269,7 +290,7 @@ def run_window(j):
                         kk = np.sort(rng.choice(ii, min(LOAD, ii.size), replace=False))
                         b = rng.uniform(-100, 100)
                         if precomp:
-                            off = (rng.uniform(0, 1, 2) - rng.uniform(0, 1, 2)) * CELL_KM
+                            off = (rng.uniform(0, 1, 2) - ux[dd]) * CELL_KM      # keyed point of the cell minus x
                             dvec = to_x(la, lo, off[0], off[1]); dc = float(np.hypot(*off))
                             k_t = tgt[kk]
                             Rt, Vt = SR[k_t, kk], SV[k_t, kk]
@@ -351,4 +372,4 @@ if __name__ == "__main__":
             print(f"  {key:26s} {mins:4.0f} min/d load met {met*100:3.0f}% | exposure {row['pair_exposure']*100:3.0f}% capture {row['pair_capture']*100:3.0f}% | "
                   + " | ".join(f"{D:g} km: loc {row[f'located_{D:g}km']*100:4.1f}% (Dop {row[f'located_doppler_{D:g}km']*100:4.1f}, pair {row[f'located_pair_{D:g}km']*100:4.1f}) misled {row[f'confident_wrong_{D:g}km']*100:4.1f}%"
                                + (f" chance {row[f'chance_{D:g}km']*100:4.1f}%" if f'chance_{D:g}km' in row else "") for D in (5.0, 20.0)), flush=True)
-    json.dump(summary, open("../results/s18_result.json" if NWIN >= 17 else "../results/s18_test.json", "w"), indent=1)
+    json.dump(summary, open(f"../results/s18{TAG}_result.json" if NWIN >= 17 else "../results/s18_test.json", "w"), indent=1)
